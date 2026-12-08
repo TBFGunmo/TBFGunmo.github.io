@@ -1,3 +1,16 @@
+.bg1 {
+  background-color: #f0ffff;
+  color: #1b292c;
+}
+.bg2 {
+  background-color: #a2b8c3;
+  color: #1b292c;
+}
+.bg3 {
+  background-color: rgb(65, 79, 85);
+  color: #1b292c;
+}
+
 .stack-section {
   position: relative;
   width: 100%;
@@ -30,9 +43,9 @@
 .section-body {
   /* min-height: 100vh; */
   padding: 2.5rem;
-  background-color: #5569701c;
+  /* background-color: #5569701c; */
   font-size: 1rem;
-  color: #373030;
+  /* color: #000000; */
 }
 
 .section-body h3 {
@@ -50,8 +63,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 5rem;
-  max-width: 85rem;
+  gap: 1rem;
+  max-width: 50rem;
   margin: 0 auto;
   padding: 2rem 0;
 }
