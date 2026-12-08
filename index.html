@@ -7,9 +7,11 @@
     <link rel="stylesheet" href="StyleCss/styleBase.css" />
     <link rel="stylesheet" href="StyleCss/sectionStack.css" />
     <link rel="stylesheet" href="StyleCss/shrinkHeader.css" />
+    <link rel="stylesheet" href="StyleCss/slideShow.css" />
 
     <!-- JavaScript -->
     <script src="Java/sectionStack.js" defer></script>
+    <script src="Java/slideShow.js" defer></script>
   </head>
 
   <body>
@@ -62,8 +64,67 @@
         <h2>Games & Projects</h2>
       </div>
 
-      <div class="section-body bg2">
-        <p>test</p>
+      <div class="game-carousel" id="gameCarousel">
+        <!-- ------------------------------------------------------------- -->
+
+        <div class="game-slide active">
+          <img src="images\19.gif" alt="Game 1 Gameplay" class="slide-bg" />
+          <div class="slide-content-wrapper">
+            <div class="slide-text-box">
+              <span class="game-tag"> Game type • UNITY / C#</span>
+              <h3>game name</h3>
+              <p>info game</p>
+              <div class="game-links">
+                <a href="" target="_blank" class="btn-outline">More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- --------------------------- 2 ---------------------------------- -->
+
+        <div class="game-slide">
+          <img src="images\19.gif" alt="Game 2 Gameplay" class="slide-bg" />
+          <div class="slide-content-wrapper">
+            <div class="slide-text-box">
+              <span class="game-tag"> Game type • UNITY / C#</span>
+              <h3>game name 2</h3>
+              <p>info game</p>
+              <div class="game-links">
+                <a href="" target="_blank" class="btn-outline">More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- --------------------------- 3 ---------------------------------- -->
+
+        <div class="game-slide">
+          <img src="images\19.gif" alt="Game 3 Gameplay" class="slide-bg" />
+          <div class="slide-content-wrapper">
+            <div class="slide-text-box">
+              <span class="game-tag"> Game type • UNITY / C#</span>
+              <h3>game name 3</h3>
+              <p>info game</p>
+              <div class="game-links">
+                <a href="" target="_blank" class="btn-outline">More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- --------------------------- controller  ---------------------------------- -->
+
+        <div class="carousel-controls">
+          <button id="prevGameBtn" class="nav-arrow" aria-label="Previous Game">
+            &lt;
+          </button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button id="nextGameBtn" class="nav-arrow" aria-label="Next Game">
+            &gt;
+          </button>
+        </div>
+
+        <!-- ------------------------------------------------------------- -->
       </div>
     </section>
 

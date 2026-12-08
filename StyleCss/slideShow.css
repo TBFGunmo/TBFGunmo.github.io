@@ -1,0 +1,190 @@
+:root {
+  /* ปรับความสูงตรงนี้ได้ง่ายๆ: 
+     - 'auto'
+     - 'calc(100vh - var(--navbar-height)) '85vh' '100vh'*/
+  --carousel-height: auto;
+
+  /* textbox */
+  --textbox-bg: rgba(18, 28, 32, 0.78);
+}
+
+.game-carousel {
+  position: relative;
+  width: 100%;
+  min-height: var(--carousel-height);
+  overflow: hidden;
+  background-color: #0d1316;
+}
+
+.game-slide {
+  display: none;
+  position: relative;
+  width: 100%;
+  min-height: var(--carousel-height);
+  animation: fadeInSlide 0.45s ease;
+}
+
+.game-slide.active {
+  display: flex;
+  align-items: center;
+}
+
+@keyframes fadeInSlide {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* for gif */
+.slide-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* text and area */
+.slide-content-wrapper {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+
+  padding: 5rem 4rem 6.5rem 4rem; /*for button*/
+  box-sizing: border-box;
+}
+
+/* AlphaBox */
+.slide-text-box {
+  width: 45%;
+  max-width: 38rem;
+  background-color: var(--textbox-bg);
+  backdrop-filter: blur(10px); /* blur bg */
+  padding: 2.5rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(0, 255, 204, 0.25);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+}
+
+.game-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #00ffcc;
+  letter-spacing: 0.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.slide-text-box h3 {
+  margin: 0 0 1rem 0;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.slide-text-box p {
+  margin: 0 0 1.5rem 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+}
+
+/* button */
+.btn-primary,
+.btn-outline {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #00ffcc;
+  color: #121c20;
+}
+
+.btn-primary:hover {
+  background-color: #00d9ad;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+}
+
+.btn-outline:hover {
+  background-color: rgba(0, 255, 204, 0.15);
+}
+
+/* 
+   control  < . . . >
+*/
+
+.carousel-controls {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background-color: rgba(18, 28, 32, 0.85);
+  backdrop-filter: blur(6px);
+  padding: 0.5rem 1.2rem;
+  border-radius: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.nav-arrow {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0.2rem 0.5rem;
+  transition:
+    color 0.2s,
+    transform 0.2s;
+}
+
+.nav-arrow:hover {
+  color: #00ffcc;
+  transform: scale(1.2);
+}
+
+.carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* dot */
+.dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.3); /* side dot */
+  transition: all 0.3s ease;
+}
+
+/* center setting */
+.dot.center-active {
+  width: 0.75rem;
+  height: 0.75rem;
+  background-color: #ffffff;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}
