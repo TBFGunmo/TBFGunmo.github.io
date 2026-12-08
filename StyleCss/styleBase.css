@@ -3,7 +3,6 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-anchor: none;
   font-size: clamp(12px, 0.85vw, 20px);
 }
 
@@ -14,10 +13,9 @@ html {
 
 body {
   margin: 0;
-  overflow-anchor: none;
   font-family: sans-serif;
-  background-color: #253033;
-  color: #ffffff;
+  background-color: #f8feff;
+  color: #f8ffff;
 }
 
 .navbar {

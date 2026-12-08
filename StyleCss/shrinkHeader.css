@@ -1,7 +1,6 @@
 #shrinkHeader {
   box-sizing: border-box;
-  position: relative;
-  z-index: 1;
+  position: sticky;
 
   width: 100%;
   height: calc(100vh);
@@ -14,16 +13,10 @@
   align-items: center;
   text-align: center;
 
-  font-size: 8rem;
+  font-size: 5rem;
   font-weight: bold;
-  padding: 0 2rem 3rem 2rem;
+  padding: 0 2rem 6rem 2rem;
   border-bottom: 1px solid #2a2a2a;
-  transition:
-    height 0.6s ease,
-    opacity 0.5s ease,
-    padding 0.6s ease,
-    border-bottom-width 0.6s ease;
-  overflow: hidden;
 }
 
 #shrinkHeader .sub-title {
@@ -31,25 +24,4 @@
   font-weight: normal;
   color: #b0c6cd;
   margin-top: 1rem;
-  /* transition: all 1s ease; */
-}
-
-#shrinkHeader.shrunk {
-  height: 4rem;
-  font-size: 1.5rem;
-  flex-direction: row;
-  justify-content: space-between;
-  padding: 0 2.5rem;
-  background-color: rgba(18, 28, 32, 0.95);
-  backdrop-filter: blur(8px);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
-}
-
-#shrinkHeader.hidden {
-  height: 0;
-  opacity: 0;
-  padding-top: 0;
-  padding-bottom: 0;
-  border-bottom-width: 0;
-  pointer-events: none;
 }
