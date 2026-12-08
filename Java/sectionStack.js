@@ -1,9 +1,9 @@
 // value
 const ScrollTrigger = 200;
 const ResetTrigger = 5;
-const ShrunkClass = "shrunk";
+const HiddenClass = "hidden";
 const header = document.getElementById("shrinkHeader");
-let isShrunk = false;
+let isHidden = false;
 
 //
 
@@ -12,12 +12,12 @@ function updateShrinkHeader() {
 
   const currentScroll = window.scrollY;
 
-  if (!isShrunk && currentScroll > ScrollTrigger) {
-    isShrunk = true;
-    header.classList.add(ShrunkClass);
-  } else if (isShrunk && currentScroll <= ResetTrigger) {
-    isShrunk = false;
-    header.classList.remove(ShrunkClass);
+  if (!isHidden && currentScroll > ScrollTrigger) {
+    isHidden = true;
+    header.classList.add(HiddenClass);
+  } else if (isHidden && currentScroll <= ResetTrigger) {
+    isHidden = false;
+    header.classList.remove(HiddenClass);
   }
 }
 
