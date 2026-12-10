@@ -27,16 +27,14 @@
   display: flex;
   align-items: center;
   padding: 0 2.5rem;
-  background-color: #1a1a1a;
-  border-top: 1px solid #333;
-  border-bottom: 1px solid #000000;
+  background-color: #1b202e;
   box-shadow: 0 0.25rem 0.6rem rgba(0, 0, 0, 0.5);
 }
 
 .section-header h2 {
   margin: 0;
   font-size: 1.2rem;
-  color: #00ffcc;
+  color: #b0c6cd;
   letter-spacing: 0.06rem;
 }
 
@@ -49,11 +47,11 @@
 }
 
 .section-body h3 {
-  color: #00ffcc;
+  color: #464646;
 }
 
 .section-body a {
-  color: #38bdf8;
+  color: #242424;
   text-decoration: none;
 }
 

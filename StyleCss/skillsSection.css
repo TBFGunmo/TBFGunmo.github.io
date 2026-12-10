@@ -44,11 +44,6 @@
   transition: border-color 0.25s ease;
 }
 
-.cap-item:hover,
-.cap-item[open] {
-  border-color: rgba(0, 255, 204, 0.45);
-}
-
 .cap-item summary {
   padding: 1rem 1.25rem;
   font-size: 1.05rem;
@@ -69,7 +64,7 @@
 .cap-item summary::after {
   content: "▼";
   font-size: 0.75rem;
-  color: #00ffcc;
+  color: #181f31;
   transition: transform 0.25s ease;
 }
 
@@ -78,7 +73,7 @@
 }
 
 .cap-item[open] summary {
-  color: #00ffcc;
+  color: #abedff;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -102,14 +97,14 @@
 }
 
 .cap-content li::marker {
-  color: #00ffcc; /* dot color */
+  color: #91b6ff; /* dot color */
 }
 
 .btn-cv {
   display: inline-block;
   margin-top: 2rem;
   padding: 0.75rem 2rem;
-  background-color: #00ffcc;
+  background-color: #4751c3;
   color: #121c20;
   font-weight: bold;
   font-size: 0.95rem;
@@ -121,7 +116,7 @@
 }
 
 .btn-cv:hover {
-  background-color: #00d9ad;
+  background-color: #6f55cc;
   transform: translateY(-2px);
 }
 

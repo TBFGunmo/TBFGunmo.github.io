@@ -1,11 +1,13 @@
 #shrinkHeader {
   box-sizing: border-box;
-  position: sticky;
+  position: relative;
+  top: 0;
+  overflow: hidden;
 
   width: 100%;
   height: calc(100vh);
   background-color: #062633;
-  color: #00ffcc;
+  color: #5a75cd;
 
   display: flex;
   flex-direction: column;
@@ -33,7 +35,6 @@
   width: 90%;
 
   background-color: rgba(18, 28, 32, 0.75);
-  border: 1px solid rgba(0, 255, 204, 0.3);
   border-radius: 0.75rem;
 
   font-size: 1rem;
@@ -41,4 +42,33 @@
   line-height: 1.6;
   color: #e2e8f0;
   text-align: center;
+}
+
+#shrinkHeader .header-bg-gif {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+#shrinkHeader .header-bg-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  background-color: rgba(6, 38, 51, 0.65);
+
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+#shrinkHeader .header-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }

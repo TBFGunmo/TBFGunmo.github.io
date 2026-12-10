@@ -69,8 +69,8 @@
   backdrop-filter: blur(10px); /* blur bg */
   padding: 2.5rem;
   border-radius: 1rem;
-  border: 1px solid rgba(0, 255, 204, 0.25);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  /* border: 1px solid rgba(0, 128, 255, 0.25); */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.875);
   color: #ffffff;
 }
 
@@ -78,7 +78,7 @@
   display: inline-block;
   font-size: 0.85rem;
   font-weight: bold;
-  color: #00ffcc;
+  color: #797a80ac;
   letter-spacing: 0.1rem;
   margin-bottom: 0.5rem;
 }
@@ -86,14 +86,14 @@
 .slide-text-box h3 {
   margin: 0 0 1rem 0;
   font-size: 2rem;
-  color: #ffffff;
+  color: #e1ebec;
 }
 
 .slide-text-box p {
   margin: 0 0 1.5rem 0;
   font-size: 1rem;
   line-height: 1.7;
-  color: #cbd5e1;
+  color: #cbd5e1b5;
 }
 
 /* button */
@@ -109,22 +109,22 @@
 }
 
 .btn-primary {
-  background-color: #00ffcc;
+  background-color: #2a296a;
   color: #121c20;
 }
 
 .btn-primary:hover {
-  background-color: #00d9ad;
+  background-color: #4a25b9;
   transform: translateY(-2px);
 }
 
 .btn-outline {
-  border: 1px solid #00ffcc;
-  color: #00ffcc;
+  border: 1px solid #3490be;
+  color: #2789ba;
 }
 
 .btn-outline:hover {
-  background-color: rgba(0, 255, 204, 0.15);
+  background-color: rgba(31, 124, 171, 0.15);
 }
 
 /* 
