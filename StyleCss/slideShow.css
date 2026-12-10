@@ -1,5 +1,5 @@
 :root {
-  /* ปรับความสูงตรงนี้ได้ง่ายๆ: 
+  /* 
      - 'auto'
      - 'calc(100vh - var(--navbar-height)) '85vh' '100vh'*/
   --carousel-height: auto;
