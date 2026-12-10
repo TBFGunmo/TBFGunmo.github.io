@@ -48,3 +48,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
   updateCarousel();
 });
+
+// -------------------------------------------------------------------------------
+
+document.addEventListener("DOMContentLoaded", () => {
+  const slideBoxes = document.querySelectorAll(".slide-text-box");
+
+  slideBoxes.forEach((box) => {
+    const tabBtns = box.querySelectorAll(".sub-tab-btn");
+    const subPages = box.querySelectorAll(".sub-slide-page");
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.getAttribute("data-target");
+
+        tabBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        subPages.forEach((page) => {
+          if (page.getAttribute("data-page") === target) {
+            page.classList.add("active");
+          } else {
+            page.classList.remove("active");
+          }
+        });
+      });
+    });
+  });
+});
