@@ -25,3 +25,20 @@
   color: #b0c6cd;
   margin-top: 1rem;
 }
+
+#shrinkHeader .header-desc-box {
+  margin-top: 1.5rem;
+  padding: 1.25rem 2rem;
+  max-width: 45rem;
+  width: 90%;
+
+  background-color: rgba(18, 28, 32, 0.75);
+  border: 1px solid rgba(0, 255, 204, 0.3);
+  border-radius: 0.75rem;
+
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.6;
+  color: #e2e8f0;
+  text-align: center;
+}

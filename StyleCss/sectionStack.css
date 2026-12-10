@@ -14,7 +14,7 @@
 .stack-section {
   position: relative;
   width: 100%;
-  margin: 0.75rem 0;
+  margin: 0;
   scroll-margin-top: calc(var(--navbar-height) + 0.75rem);
 }
 
@@ -93,4 +93,39 @@
   font-size: 3rem;
   color: #000000;
   font-weight: bold;
+}
+
+/* ----------------------------------------------------------------------------------------------------------- */
+
+.contact-content:has(.game-embed-container) {
+  max-width: 1280px;
+  padding: 2rem 0;
+}
+
+.game-embed-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.game-embed-container iframe {
+  width: 100%;
+  max-width: 1280px;
+  aspect-ratio: 1280 / 740;
+  height: auto;
+  border-radius: 0.75rem;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.game-embed-container iframe:fullscreen,
+.game-embed-container iframe:-webkit-full-screen {
+  max-width: none;
+  width: 100vw;
+  height: 100vh;
+  border: none;
+  border-radius: 0;
 }

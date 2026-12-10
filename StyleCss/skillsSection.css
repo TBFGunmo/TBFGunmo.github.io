@@ -169,3 +169,32 @@
   font-size: 0.9rem;
   color: #191a1b;
 }
+
+.skill-item-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.65rem;
+  transition: transform 0.2s ease;
+}
+
+.skill-item-2:hover {
+  transform: translateY(-4px);
+}
+
+.skill-item-2 i {
+  font-size: 6rem;
+  color: #171717;
+}
+
+.skill-item-2 img {
+  width: 2.8rem;
+  height: 2.8rem;
+  object-fit: contain;
+}
+
+.skill-item-2 span {
+  font-size: 0.9rem;
+  color: #191a1b;
+}

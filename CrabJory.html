@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="StyleCss/styleBase.css" />
+    <link rel="stylesheet" href="StyleCss/sectionStack.css" />
+    <link rel="stylesheet" href="StyleCss/shrinkHeader.css" />
+    <link rel="stylesheet" href="StyleCss/slideShow.css" />
+    <link rel="stylesheet" href="StyleCss/skillsSection.css" />
+    <link rel="stylesheet" href="StyleCss/contact.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- JavaScript -->
+    <script src="Java/sectionStack.js" defer></script>
+    <script src="Java/slideShow.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Pre-bar -->
+
+    <header id="shrinkHeader">
+      <div>CrabJory</div>
+      <div class="sub-title">Puzzle , Fragile</div>
+      <div class="header-desc-box">
+        CrabJory เป็นเกมเเนว Puzzle ที่มาในคอนเซปต์ Fragile
+        โดยผู้เล่นจะได้รับบทเป็น "วิญญาณปู" ที่ติดอยู่ในโรงงานเเปรรูปปูเเห่งนี้
+        โดยเรานั้นจะต้องช่วยเหลือปูตัวอื่นให้รอดพ้นจากเครื่องจักร โดยการค้นหา
+        เเละปิดวงกรมันก่อนที่ปูเหล่านั้นจะถูกเเปรรูป
+      </div>
+    </header>
+
+    <!-- Bar -->
+    <nav class="navbar">
+      <a href="#" class="nav-logo">TBFgunmo</a>
+      <ul class="nav-links">
+        <li><a href="#MyWork">My Role</a></li>
+        <li><a href="#Highlight">Highlight Systems</a></li>
+        <li><a href="#Download">Play Game</a></li>
+      </ul>
+    </nav>
+
+    <!-- Bar information (my work) -->
+
+    <section id="MyWork" class="stack-section">
+      <!-- <div class="section-header" style="--index: 0">
+        <h2>Tech Stack & Skills</h2>
+      </div> -->
+
+      <div class="section-body bg2">
+        <div class="skills-split-container">
+          <div class="capabilities-col">
+            <h2>My Role in this project</h2>
+            <!-- <p class="col-desc">
+              
+            </p> -->
+
+            <div class="accordion-list">
+              <details class="cap-item">
+                <summary>Gameplay / Systems Design</summary>
+                <div class="cap-content">
+                  <ul>
+                    <li>1</li>
+                    <li>2</li>
+                    <li>3</li>
+                  </ul>
+                </div>
+              </details>
+
+              <!-- รายการที่ 2 -->
+              <details class="cap-item">
+                <summary>Coding</summary>
+                <div class="cap-content">
+                  <ul>
+                    <li>2</li>
+                    <li>1</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+
+            <!-- CV  -->
+            <!-- <a href="files/TBFgunmo_CV.pdf" target="_blank" class="btn-cv"> Download CV</a> -->
+          </div>
+
+          <!-- https://devicon.dev/ -->
+          <div class="tools-col">
+            <h2>Tools</h2>
+
+            <div class="skills-grid">
+              <div class="skill-item-2">
+                <i class="devicon-unity-plain colored"></i>
+                <span>Unity</span>
+              </div>
+
+              <div class="skill-item-2">
+                <i class="devicon-csharp-plain colored"></i>
+                <span>C#</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bar information (Game) -->
+
+    <section id="Highlight" class="stack-section">
+      <div class="section-header" style="--index: 0">
+        <h2>Highlight Systems</h2>
+      </div>
+
+      <div class="game-carousel" id="gameCarousel">
+        <!-- ------------------------------------------------------------- -->
+
+        <div class="game-slide active">
+          <img src="images\19.gif" alt="Game 1 Gameplay" class="slide-bg" />
+          <div class="slide-content-wrapper">
+            <div class="slide-text-box">
+              <span class="game-tag"> Game type • UNITY / C#</span>
+              <h3>game name</h3>
+              <p>info game</p>
+              
+            </div>
+          </div>
+        </div>
+        <!-- --------------------------- 2 ---------------------------------- -->
+
+        <div class="game-slide">
+          <img src="images\19.gif" alt="Game 2 Gameplay" class="slide-bg" />
+          <div class="slide-content-wrapper">
+            <div class="slide-text-box">
+              <span class="game-tag"> Game type • UNITY / C#</span>
+              <h3>game name 2</h3>
+              <p>info game</p>
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- --------------------------- 3 ---------------------------------- -->
+
+        <div class="game-slide">
+          <img src="images\19.gif" alt="Game 3 Gameplay" class="slide-bg" />
+          <div class="slide-content-wrapper">
+            <div class="slide-text-box">
+              <span class="game-tag"> Game type • UNITY / C#</span>
+              <h3>game name 3</h3>
+              <p>info game</p>
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- --------------------------- controller  ---------------------------------- -->
+
+        <div class="carousel-controls">
+          <button id="prevGameBtn" class="nav-arrow" aria-label="Previous Game">
+            &lt;
+          </button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button id="nextGameBtn" class="nav-arrow" aria-label="Next Game">
+            &gt;
+          </button>
+        </div>
+
+        <!-- ------------------------------------------------------------- -->
+      </div>
+    </section>
+
+    <!-- Bar information (contact) -->
+
+    <section id="Download" class="stack-section">
+      <div class="section-header" style="--index: 0">
+        <h2>Game</h2>
+      </div>
+
+      <div class="section-body bg3">
+        <div class="contact-content">
+          <h2>Play on Web</h2>
+
+          <div class="game-embed-container">
+            <iframe
+              frameborder="0"
+              src="https://itch.io/embed-upload/20095613?color=252d31"
+              allowfullscreen=""
+              allow="fullscreen"
+              width="1280"
+              height="740"
+            ></iframe>
+          </div>
+
+          <!-- <p class="contact-subtitle">download</p> -->
+
+          <!-- icon -->
+          <!-- <div class="contact-icons">
+            <a
+              href="https://gjpl.itch.io/"
+              target="_blank"
+              aria-label="Itch.io"
+              title="Itch.io"
+            >
+              <i class="fa-solid fa-store"></i>
+            </a> -->
+            <!-- <a
+              href="files/Resume.pdf"
+              target="_blank"
+              aria-label="Resume"
+              title="Resume"
+            >
+              <i class="fa-solid fa-file-lines"></i>
+            </a> -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
