@@ -217,11 +217,10 @@
 }
 
 .sub-tab-btn.active {
-  background-color: #2f2b6b;
+  background-color: #4089e2;
   color: #0b1114;
 }
 
-/* ซ่อน-แสดงหน้าย่อย */
 .sub-slide-page {
   display: none;
   animation: fadeInSubSlide 0.25s ease;
@@ -256,4 +255,189 @@
   max-height: 11rem;
   object-fit: contain;
   display: block;
+}
+
+/* --------------------------------------------------------------------------------------------------------------- */
+
+.sub-slide-image {
+  position: relative;
+  cursor: zoom-in;
+}
+
+.expand-img-btn {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  width: 2rem;
+  height: 2rem;
+  background-color: rgba(37, 30, 68, 0.85);
+  color: #3871ff;
+  border: 1px solid rgba(65, 114, 250, 0.4);
+  border-radius: 0.35rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 5;
+}
+
+.expand-img-btn:hover {
+  background-color: #1118f2;
+  color: #9ce7b7;
+  transform: scale(1.08);
+}
+
+.img-lightbox-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: rgba(5, 10, 14, 0.92);
+  backdrop-filter: blur(6px);
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  cursor: zoom-out;
+}
+
+.img-lightbox-modal.open {
+  display: flex;
+  animation: fadeInLightbox 0.2s ease;
+}
+
+@keyframes fadeInLightbox {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.img-lightbox-modal img {
+  max-width: 92vw;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+  cursor: default;
+}
+
+.close-lightbox-btn {
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 1.5rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.close-lightbox-btn:hover {
+  background-color: #a5215c;
+  border-color: #b02222;
+}
+
+/* -------------------------------------------------------------------------------------------- */
+.slide-text-box.system-detail-box {
+  position: relative;
+}
+
+.box-git-link {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #cbd5e1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.box-git-link:hover {
+  background-color: #5a75cd;
+  border-color: #5a75cd;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.section-header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-right: 1.5rem;
+}
+
+.header-git-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  margin-left: 1rem;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.4rem;
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.header-git-btn:hover {
+  background-color: #5a75cd;
+  border-color: #5a75cd;
+  color: #ffffff;
+}
+
+.slide-top-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.25rem;
+}
+
+.slide-top-bar .sub-slide-tabs {
+  margin-bottom: 0;
+}
+
+.slide-git-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  background-color: rgba(3, 4, 45, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.5rem;
+  color: #cbd5e1;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.slide-git-btn:hover {
+  background-color: #3758c5;
+  border-color: #3e66e9;
+  color: #ffffff;
+  transform: translateY(-1px);
 }

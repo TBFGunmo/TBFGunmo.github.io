@@ -193,3 +193,20 @@
   font-size: 0.9rem;
   color: #191a1b;
 }
+
+/* --------------------------------------------------------------------------------------------------------------------------- */
+
+.cap-content ul li a.jump-to-slide {
+  color: #cbd5e1;
+  text-decoration: none;
+  display: inline;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+  cursor: pointer;
+}
+
+.cap-content ul li a.jump-to-slide:hover {
+  color: #00b3ff;
+  transform: translateX(6px);
+}
