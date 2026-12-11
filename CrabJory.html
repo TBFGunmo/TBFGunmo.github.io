@@ -30,7 +30,7 @@
 
     <header id="shrinkHeader">
       <img
-        src="images\19.gif"
+        src="images/Crabjory/page.gif"
         alt="CrabJory Background"
         class="header-bg-gif"
       />
@@ -143,12 +143,6 @@
                         Unique Machine Behavior / Button Active | &lt;click&gt;
                       </a>
                     </li>
-
-                    <li>
-                      <a href="#fallingDamage-design" class="jump-to-slide">
-                        Falling Damage | &lt;click&gt;
-                      </a>
-                    </li>
                   </ul>
                 </div>
               </details>
@@ -214,7 +208,11 @@
         <!-- ------------------------------------------------------------- -->
 
         <div class="game-slide active">
-          <img src="images\19.gif" alt="Game 1 Gameplay" class="slide-bg" />
+          <img
+            src="images/Crabjory/machineGhost.gif"
+            alt="Game 1 Gameplay"
+            class="slide-bg"
+          />
           <div class="slide-content-wrapper">
             <div class="slide-text-box">
               <div class="sub-slide-tabs">
@@ -237,7 +235,14 @@
               >
                 <span class="game-tag">UNITY / C#</span>
                 <h3>Ghost Mode</h3>
-                <p>info</p>
+                <p>
+                  ระบบนี้ เป็นระบบ Gameplay หลักของเกม คือ
+                  การที่ผุ้เล่นต้องกดเข้าสู่โหมดนี้
+                  เพื่อที่จะสามารถเห็นระบบวงจรของเครื่องจักร เเละสามารถ interact
+                  กับปุ่มหรือสิ่งของได้
+                  เพื่อเป็นการป้องกันไม่ให้เครื่องจักรนั้นๆ
+                  ทำลายปูที่เราต้องปกป้อง
+                </p>
               </div>
 
               <div
@@ -246,13 +251,51 @@
                 data-page="design"
               >
                 <span class="game-tag">Design/Coding</span>
-                <h3>My Class Diagram</h3>
+                <h3>My Class Diagram (ระบบ Ghost Mode)</h3>
 
                 <div class="sub-slide-image">
                   <img src="images/Crabjory/diagram_GhostMode.png" />
                 </div>
                 <br />
-                <p>info</p>
+                <p>สำหรับการทำงานของระบบนี้</p>
+                <p>
+                  &emsp;&emsp;เริ่มจาก code ชุด GameManager เเละ
+                  GhostStaminaManager โดย GhostStaminaManager
+                  จะเป็นตัวหลักที่จะทำการอ่านค่า input ของผู้เล่นว่ากด spacebar
+                  ไหม ถ้าใช่จะทำการเรียกใช้ GameManager เปิดโหมด GhostMode
+                  เเละทำการลด stamina
+                  ลงตลอดเวลาจนกว่าผู้เล่นจะปล่อยหรือพลังงานหมด
+                </p>
+                <p>
+                  &emsp;&emsp;ถัดมา code ชุด ghostMode จะเป็นไฟล์ที่ออกเเบบมาให้
+                  reuse ได้โดยจะนำไปใส่คู่กับ prefabs ของเครื่องจักร เเละสายไฟ
+                  ปุ่ม เเละทุกๆ Gameobject ในเกม โดย script นี้หน้าที่ของมันคือ
+                  เป็นตัวเเสดง Highlight ของสิ่งของนั้น ๆ ที่เมื่อเข้า ghostMode
+                  เมื่อเราต้องการให้มันเเสดง ถ้าไม่เมื่อเข้าสู่โหมด
+                  จะทำงานเพียงเเค่การทำให้สิ่งของนั้นจางลง โดยการทำงานคือ
+                  Gameobject ที่ใส่ script นี้จะต้องมี gameobject 2 ส่วนคือ
+                  ส่วนปกติ กับส่วนที่ไว้เเสดงใน GhostMode โดยเมื่อ GameManager
+                  สั่งเข้าสู่ GhostMode ตัว script จะทราบผ่านตัวเเปร
+                  เเละเรียกใช้ changeMode() โดยจะทำการลดค่า alpha ของ sprite
+                  ในส่วนปกติลง เเละถ้า script นี้ของสิ่งตั้งไว้ว่า
+                  showOnGhostMode จะทำการเปิดส่วนที่ไว้เเสดงใน GhostMode
+                  เเละเปลี่ยนสีตามค่าที่ตั้งไว้
+                </p>
+                <p>
+                  &emsp;&emsp; ถัดมาคือ Button ObstacleBase เเละ Cable จะเป็น
+                  script ที่มีการบังคับ set ค่าใน start ดึงเอาค่าของ script
+                  GhostMode ออกมาอ่านเเละตั้งค่าให้กับลูกค่ายของมัน เพื่อที่
+                  designer จะได้ตั้งสีเพียงเเค่จุดๆเดียวเเละเปลี่ยนทั้งหมด
+                  ไม่ต้องทุกตัว เช่น ภายใน script ของปุ่ม จะมีการเก็บ list
+                  ของสายไฟ cable
+                  ที่ตัวของมันจะเเสดงเส้นเชื่อมระหว่างปุ่มกับตัวของ machine
+                  เพื่อให้เห็นว่าปุ่มนี้จะส่งทำงานให้กับเครื่องจักรอะไร
+                  ซึ่งในตอนก่อนเริ่มเกม ระบบจะทำการไล่ดึงเอา script GhostMode
+                  ของทุกๆ cable มา set ค่าสีให้เป็นสีเดียวกับปุ่ม เพื่อที่ Level
+                  Designer จะได้ไม่ต้องไปไล่ปรับสีให้ตรงกันทุกอัน
+                  เเละเวลาปรับสีจะได้ปรับเเค่ที่ตัวปุ่มอย่างเดียว
+                </p>
+
                 <br />
                 <h3>Unity Inspector</h3>
 
@@ -260,7 +303,9 @@
                   <img src="images/Crabjory/pic_GhostMode.png" />
                 </div>
                 <br />
-                <p>info</p>
+                <p>
+                  ตัวอย่าง component script ใน inspector ของ Hydraulic Mechine
+                </p>
               </div>
             </div>
           </div>
@@ -268,7 +313,11 @@
         <!-- --------------------------- 2 ---------------------------------- -->
 
         <div class="game-slide">
-          <img src="images\19.gif" alt="Game 1 Gameplay" class="slide-bg" />
+          <img
+            src="images/Crabjory/machineGhost.gif"
+            alt="Game 1 Gameplay"
+            class="slide-bg"
+          />
           <div class="slide-content-wrapper">
             <div class="slide-text-box">
               <div class="sub-slide-tabs">
@@ -291,7 +340,16 @@
               >
                 <span class="game-tag">UNITY / C#</span>
                 <h3>Unique Machine Behavior</h3>
-                <p>info</p>
+                <p>
+                  ภายในเกม จะมีอุปสรรค์หลักๆของตัวเกมคือเครื่องจักร
+                  ซึ่งภายในเกมมีหลักๆอยู่ 5 ชนิดที่มีระบบการทำงานเเตกต่างกัน
+                  ได้เเก่
+                </p>
+                <p>
+                  สายพาน-ConveyorBelt, พัดลม-Fan, เครื่องบีบอัด-HydraulicPressม
+                  พวกหม้อต้มที่มีฝาปิด-MagnetMachine
+                  ตะเเกรงสำหรับใช้ข้ามบ่อน้ำมัน-Spatula
+                </p>
               </div>
 
               <div
@@ -306,7 +364,40 @@
                   <img src="images/Crabjory/diagram_machine.png" />
                 </div>
                 <br />
-                <p>info</p>
+                <p>
+                  เนื่องจากในการออกเเบบ
+                  ทุกเครื่องจักรจะมีการถูกเรียกใช้เพื่อสั่งให้การทำงานมันหยุด
+                  หรือเปลี่ยนรูปเเบบผ่าน button
+                  ผมจึงออกเเบบให้ทุกๆเครื่องจักรที่สามารถใช้งานผ่านปุ่มได้
+                  มาเป็นคลาสลูกที่สืบถอดมาจากคลาสเเม่คือ ObstacleBase
+                  เเละบังคับให้สืบถอด method ที่จำเป็นต้องใช้มาจากคลาสเเม่
+                </p>
+                <p>
+                  สำหรับ mechine ที่ต้องมี pattern เช่น
+                  เครื่องบีบอัด-HydraulicPress ที่จะต้องมีจังหวะการขึ้นลง
+                  ผมใช้การสร้าง list ของ boolean ขึ้นมา โดย true คือ เปิด เเละ
+                  false คือ ปิด ซึ่งจะเรียกใช้ผ่านลูปใน Coroutine ที่จะทำการไล่
+                  list ไปเรื่อยๆ โดยทุกๆการไล่จะใส่ yield return waitforsec ไป 1
+                  วินาที ทุกๆครึ่งจักรที่มี pattern เพื่อให้ทุกเครื่องจักรจะอิง
+                  1 นาทีในการเดิน pattern เหมือนกัน เช่น [T,F,T,F] ใน 4 วินาที
+                  วิเเรกเครื่องจะทำงาน 2 หยุดทำงาน 3 ทำงาน เเละ 4 หยุดทำงาน
+                  สนไปเรื่อยๆ
+                </p>
+                <p>
+                  ภายใน script ของปุ่ม จะมีการเก็บ mechine
+                  ที่ทางตัวปุ่มจะทำการเรียกใช้ผ่าน list โดยสามารถเพิ่มลดจำนวน
+                  หรือไม่ต้องใส่ก็ได้ในกรณีที่เราอยากจะทำปุ่มหลอก
+                  ซึ่งการทำงานก็คือ จะทำการไล่เรียก script obstacleBase
+                  ของทุกตัวที่เก็บไว้ใน list สั่งให้ทำการ activateObstacle
+                </p>
+                <p>
+                  นอกจากปุ่มที่จะมีการ เปิด/ปิด
+                  เเล้วยังมีปุ่มพิเศษที่ทำมาเป้นวงล้อ เพื่อเช่นกับ spatula
+                  เพื่อให้ผู้เล่นสามารถควบคุมการหมุนได้ ซึ่งจะทำงานเหมือนกับ
+                  button เเต่จะใช้การเก็บเป็ยจุดหมุนเเละสั่งให้ตัว spatula หมุน
+                  pivot ตามองศาของวงล้อเเทน
+                </p>
+
                 <br />
                 <h3>Unity Inspector</h3>
 
@@ -314,7 +405,10 @@
                   <img src="images/Crabjory/pic_machine.png" />
                 </div>
                 <br />
-                <p>info</p>
+                <p>
+                  ตัวอย่าง component script ใน inspector ของปุ่ม
+                  ที่เมื่อทำงานจะสั่งให้ conveyorbelt สลับทิศการทำงาน
+                </p>
               </div>
             </div>
           </div>
@@ -323,7 +417,11 @@
         <!-- --------------------------- 3 ---------------------------------- -->
 
         <div class="game-slide">
-          <img src="images\19.gif" alt="Game 1 Gameplay" class="slide-bg" />
+          <img
+            src="images/Crabjory/fall.gif"
+            alt="Game 1 Gameplay"
+            class="slide-bg"
+          />
           <div class="slide-content-wrapper">
             <div class="slide-text-box">
               <div class="sub-slide-tabs">
@@ -346,7 +444,15 @@
               >
                 <span class="game-tag">UNITY / C#</span>
                 <h3>Falling Damage</h3>
-                <p>info</p>
+                <p>
+                  ระบบนี้
+                  เป็นระบบที่ออกเเบบมาเพื่อที่จะใช้ในการเป็นลูกเล่นเเละอุปสรรค์ให้กับผู้เล่น
+                  ในส่วนที่ผู้เล่นนั้นจะต้องทำการพยุงปูให้ค่อยๆหล่นลงมาจากที่สูง
+                  โดยต้องป้องกันไม่ให้สูงเกินไป
+                  โดยการใช้อุปสรรค์ในด่านมาเป็นตัวช่วย เช่น spatula
+                  โดยผมได้ออกเเบบมาให้ ทางระบบนั้นสามารถปรับค่าได้ง่าย
+                  เเละมีการเเสดงผลให้เห็นเป็นภาพผ่าน gizmo
+                </p>
               </div>
 
               <div
